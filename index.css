@@ -1,0 +1,89 @@
+body{
+    background-color: blue;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    position: relative;
+}
+
+section{
+    height: 100vh;
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#section3{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-content: space-around;
+    height: 60%;
+}
+
+span{
+    background-color: rgba(0, 0, 0, 0.603);
+    color: white;
+}
+
+#span1, #span2{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    border-radius: 20px;
+    align-content: center;
+}
+
+.phi{
+    font-size: 40px;
+}
+
+#span3{
+    padding: 10px;
+    width: 50%;
+    display: inline-block;
+    align-self: center;
+    background-color: rgba(255, 255, 255, 0.548);
+    border-radius: 25px;
+    text-align: center;
+    color: black;
+}
+
+button{
+    width: 25%;
+    padding: 1px 10px;
+    align-self: center;
+    background-color: rgba(255, 255, 255, 0.699);
+    border-radius: 25px;
+    text-align: center;
+    font-size: 10PX;
+}
+#button1{
+    background-color: blue;
+    color: white;
+}
+
+img{
+    width: 50px;
+    height: 50px;
+    align-self: center;
+}
+
+
+#leftP2{
+    color: black;
+}
+
+.green{
+    background-color: greenyellow;
+}
+
+.gray{
+    background-color: gray;
+}
